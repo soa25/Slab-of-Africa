@@ -180,6 +180,7 @@ export const recentAdditions: Artwork[] = [
     year: 2024,
     image: '/images/recent/bonded-souls.jpg',
     aspectRatio: 'portrait',
+    sold: true,
     featured: true,
     description: 'Placeholder description for this work.',
     images: [
@@ -195,7 +196,7 @@ export const recentAdditions: Artwork[] = [
     title: 'Elder',
     artist: 'Farayi Nyakanyanza',
     material: 'Leopard Stone',
-    size: '13 × 10 in',
+    size: '14.5 × 13 × 7 in',
     image: '/images/recent/elder-phillip.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
