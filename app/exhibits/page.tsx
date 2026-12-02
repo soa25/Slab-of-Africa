@@ -306,7 +306,7 @@ function ArtFairMontRow() {
 // ─── Entry 3 — West Portal Gallery, expands inline ────────────────────────
 // Bio mirrors Gift Rusere's entry on the Artists page
 // Works on show — pulled from the collection so photos stay in sync
-const WEST_PORTAL_WORKS = ['Bonded Souls', 'Infinity']
+const WEST_PORTAL_WORKS = ['Bonded Souls', 'Infinity', 'Unfolding', "Dancer's Turn"]
   .map(title => collection.find(w => w.title === title))
   .filter((w): w is NonNullable<typeof w> => Boolean(w))
 
@@ -368,7 +368,7 @@ function WestPortalRow() {
               as part of a featured artists exhibition
             </>
           }
-          meta={['San Francisco, California', 'October — November 2026']}
+          meta={['San Francisco, California', 'October 2026 — January 2027']}
           theme={CREAM}
           open={open}
           indicator={
@@ -441,6 +441,22 @@ function WestPortalRow() {
                     >
                       {work.material}{work.size ? ` · ${work.size}` : ''}
                     </p>
+                    {/* Same "Sold" label as the homepage cards */}
+                    {work.sold && (
+                      <p
+                        className="font-body mt-2"
+                        style={{
+                          fontFamily: 'var(--font-jost)',
+                          fontSize: '0.68rem',
+                          letterSpacing: '0.2em',
+                          textTransform: 'uppercase',
+                          color: 'var(--terracotta)',
+                          fontWeight: 400,
+                        }}
+                      >
+                        Sold
+                      </p>
+                    )}
                   </ScrollReveal>
                 ))}
               </div>
