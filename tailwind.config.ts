@@ -16,6 +16,8 @@ const config: Config = {
         charcoal: '#1C1917',
         dark: '#0C0A09',
         accent: 'var(--accent)', // defined in globals.css
+        'accent-text': 'var(--accent-text)',
+        'accent-text-on-stone': 'var(--accent-text-on-stone)',
         stone: '#9A8A7A',
         muted: '#6E5F52',
         border: '#E5DDD4',

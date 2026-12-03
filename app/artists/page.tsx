@@ -56,7 +56,7 @@ function ArtistRow({ artist, isLast }: { artist: typeof ARTISTS[0]; isLast: bool
         >
           <div className="flex items-center justify-between">
             <h2
-              className="font-display text-charcoal transition-colors duration-300 group-hover:text-accent"
+              className="font-display text-charcoal transition-colors duration-300 group-hover:text-accent-text-on-stone"
               style={{
                 fontSize: 'clamp(2rem, 4.5vw, 4rem)',
                 fontWeight: 300,

@@ -503,7 +503,7 @@ const ArtworkCard = memo(function ArtworkCard({
 function CardCaption({ artwork }: { artwork: Artwork }) {
   return (
     <div className="pt-3 md:pt-5 break-words">
-      <h3 className="font-display text-charcoal group-hover:text-accent transition-colors duration-300 text-[0.95rem] leading-snug md:text-[clamp(1.1rem,1.5vw,1.6rem)] md:leading-normal">
+      <h3 className="font-display text-charcoal group-hover:text-accent-text transition-colors duration-300 text-[0.95rem] leading-snug md:text-[clamp(1.1rem,1.5vw,1.6rem)] md:leading-normal">
         {artwork.title}
       </h3>
       {artwork.artist && <p className="font-body text-muted mt-1 md:mt-1.5 text-[0.75rem] md:text-sm">— {artwork.artist}</p>}
@@ -541,7 +541,7 @@ function CardCaption({ artwork }: { artwork: Artwork }) {
             fontSize: '0.68rem',
             letterSpacing: '0.2em',
             textTransform: 'uppercase',
-            color: 'var(--accent)',
+            color: 'var(--accent-text)',
             fontWeight: 400,
           }}
         >
@@ -563,7 +563,7 @@ function CardCaption({ artwork }: { artwork: Artwork }) {
             fontSize: '0.68rem',
             letterSpacing: '0.2em',
             textTransform: 'uppercase',
-            color: 'var(--accent)',
+            color: 'var(--accent-text)',
             fontWeight: 400,
             textDecoration: 'none',
             transition: 'opacity 0.2s ease, text-decoration 0.2s ease',
@@ -782,7 +782,7 @@ export default function HomePage() {
           <p className="section-label mt-8 text-accent">Slab of Africa</p>
           <ScrollReveal delay={0.1}>
             <p className="font-body text-muted text-sm mt-4">
-              <a href="/about" className="link-underline" style={{ color: 'inherit', transition: 'color 0.25s ease' }} onMouseEnter={e => { if (canHover()) e.currentTarget.style.color = 'var(--accent)' }} onMouseLeave={e => (e.currentTarget.style.color = 'inherit')}>Learn about the Shona sculpture tradition</a>
+              <a href="/about" className="link-underline" style={{ color: 'inherit', transition: 'color 0.25s ease' }} onMouseEnter={e => { if (canHover()) e.currentTarget.style.color = 'var(--accent-text)' }} onMouseLeave={e => (e.currentTarget.style.color = 'inherit')}>Learn about the Shona sculpture tradition</a>
             </p>
           </ScrollReveal>
         </div>

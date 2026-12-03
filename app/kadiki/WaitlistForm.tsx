@@ -59,7 +59,7 @@ export default function WaitlistForm() {
             fontWeight: 500,
             letterSpacing: '0.18em',
             textTransform: 'uppercase',
-            color: 'var(--accent)',
+            color: 'var(--accent-text)',
             cursor: 'pointer',
           }}
         >
@@ -67,7 +67,7 @@ export default function WaitlistForm() {
         </button>
       </form>
       {status === 'error' && (
-        <p className="font-body mt-4" role="alert" style={{ fontSize: '0.85rem', color: 'var(--accent)' }}>
+        <p className="font-body mt-4" role="alert" style={{ fontSize: '0.85rem', color: 'var(--accent-text)' }}>
           Something went wrong. Please try again.
         </p>
       )}

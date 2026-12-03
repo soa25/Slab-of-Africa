@@ -13,7 +13,9 @@ export default function Footer() {
   const borderColor = isDark ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.08)'
   const logoColor   = isDark ? '#D8CCBF' : '#1C1917'
   const mutedColor  = isDark ? '#6A5A4A' : '#6E5F52'
-  const hoverColor  = isDark ? 'var(--accent-on-dark-hover)' : 'var(--accent)'
+  // Hover text: lighter brass on dark footers, darker brass on the greige Artists and Exhibits pages
+  const onStone     = pathname === '/artists' || pathname === '/exhibits'
+  const hoverColor  = isDark ? 'var(--accent-on-dark-hover)' : onStone ? 'var(--accent-text-on-stone)' : 'var(--accent-text)'
 
   return (
     <footer

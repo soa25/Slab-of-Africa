@@ -9,11 +9,13 @@
   --charcoal: #1C1917;
   --dark: #0C0A09;
   /* Accent: the one place to change it. Used for hover states, thin underlines and rules, the active nav item and Sold/Inquire labels.
-     --accent / --accent-hover sit on light backgrounds; the on-dark tints (same hue, lighter) keep at least 4.5:1 on dark ones. */
-  --accent: #6E2B2F;          /* oxblood */
-  --accent-hover: #8A3A3F;    /* filled button hover on light backgrounds */
-  --accent-on-dark: #C27479;  /* text, lines and dots on near-black backgrounds */
-  --accent-on-dark-hover: #D0949A; /* hover text on dark backgrounds, including the green Marin page */
+     All shades are the same slate hue. Text shades keep at least 4.5:1 contrast on the backgrounds they sit on. */
+  --accent: #2F3E4E;               /* slate: thin lines, hover effects and fills on light backgrounds */
+  --accent-hover: #435669;         /* filled button hover on light backgrounds (white text stays readable) */
+  --accent-text: #2F3E4E;          /* text and links on cream and linen backgrounds */
+  --accent-text-on-stone: #2F3E4E; /* hover text on the greige Artists and Exhibits pages */
+  --accent-on-dark: #8FA3B8;       /* text, lines and dots on dark backgrounds */
+  --accent-on-dark-hover: #B0C0D0; /* hover text on dark backgrounds, including the green Marin page */
   --stone: #9A8A7A;
   --muted: #6E5F52;
   --border: #E5DDD4;
