@@ -14,7 +14,7 @@ const D = {
   textFaint:   '#7A6A5A',
   border:      'rgba(255,255,255,0.08)',
   borderFocus: '#C8AE96',
-  accent:      '#C1522A',
+  accent:      'var(--accent-on-dark)',
   accentLight: '#C8AE96',
 }
 
@@ -177,7 +177,7 @@ export default function InquirePage() {
                   className="w-12 h-12 rounded-full flex items-center justify-center mb-8"
                   style={{ border: `1px solid ${D.accent}` }}
                 >
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={D.accent} strokeWidth="1.5" strokeLinecap="round">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style={{ stroke: D.accent }} strokeWidth="1.5" strokeLinecap="round">
                     <polyline points="20 6 9 17 4 12" />
                   </svg>
                 </div>

@@ -42,7 +42,7 @@ export default function WaitlistForm() {
           required
           aria-label="Email address"
           placeholder="you@example.com"
-          className="form-input flex-1 !border-b-[rgba(28,25,23,0.2)] focus:!border-b-[#C1522A]"
+          className="form-input flex-1 !border-b-[rgba(28,25,23,0.2)] focus:!border-b-[var(--accent)]"
           value={email}
           onChange={e => setEmail(e.target.value)}
         />
@@ -59,7 +59,7 @@ export default function WaitlistForm() {
             fontWeight: 500,
             letterSpacing: '0.18em',
             textTransform: 'uppercase',
-            color: 'var(--terracotta)',
+            color: 'var(--accent)',
             cursor: 'pointer',
           }}
         >
@@ -67,7 +67,7 @@ export default function WaitlistForm() {
         </button>
       </form>
       {status === 'error' && (
-        <p className="font-body mt-4" role="alert" style={{ fontSize: '0.85rem', color: 'var(--terracotta)' }}>
+        <p className="font-body mt-4" role="alert" style={{ fontSize: '0.85rem', color: 'var(--accent)' }}>
           Something went wrong. Please try again.
         </p>
       )}

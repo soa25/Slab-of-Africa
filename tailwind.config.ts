@@ -15,8 +15,7 @@ const config: Config = {
         'warm-white': '#FAF8F4',
         charcoal: '#1C1917',
         dark: '#0C0A09',
-        terracotta: '#C1522A',
-        'terracotta-light': '#D4714A',
+        accent: 'var(--accent)', // defined in globals.css
         stone: '#9A8A7A',
         muted: '#6E5F52',
         border: '#E5DDD4',

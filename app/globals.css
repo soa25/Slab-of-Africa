@@ -8,8 +8,12 @@
   --warm-white: #FAF8F4;
   --charcoal: #1C1917;
   --dark: #0C0A09;
-  --terracotta: #C1522A;
-  --terracotta-light: #D4714A;
+  /* Accent: the one place to change it. Used for hover states, thin underlines and rules, the active nav item and Sold/Inquire labels.
+     --accent / --accent-hover sit on light backgrounds; the on-dark tints (same hue, lighter) keep at least 4.5:1 on dark ones. */
+  --accent: #6E2B2F;          /* oxblood */
+  --accent-hover: #8A3A3F;    /* filled button hover on light backgrounds */
+  --accent-on-dark: #C27479;  /* text, lines and dots on near-black backgrounds */
+  --accent-on-dark-hover: #D0949A; /* hover text on dark backgrounds, including the green Marin page */
   --stone: #9A8A7A;
   --muted: #6E5F52;
   --border: #E5DDD4;
@@ -40,7 +44,7 @@ body {
 
 /* ─── Selection ──────────────────────────────────────── */
 ::selection {
-  background-color: var(--terracotta);
+  background-color: var(--accent);
   color: var(--warm-white);
 }
 
@@ -222,7 +226,7 @@ h1, h2, h3 {
 }
 
 .form-input:focus {
-  border-bottom-color: var(--terracotta);
+  border-bottom-color: var(--accent);
 }
 
 .form-select {
@@ -241,7 +245,7 @@ h1, h2, h3 {
 }
 
 .form-select:focus {
-  border-bottom-color: var(--terracotta);
+  border-bottom-color: var(--accent);
 }
 
 .form-select option {
@@ -303,12 +307,12 @@ h1, h2, h3 {
   }
 }
 
-/* ─── Terracotta button ──────────────────────────────── */
+/* ─── Accent button ────────────────────────────────────── */
 .btn-primary {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background-color: var(--terracotta);
+  background-color: var(--accent);
   color: var(--warm-white);
   padding: 0.875rem 2rem;
   font-family: var(--font-jost), system-ui, sans-serif;
@@ -323,7 +327,7 @@ h1, h2, h3 {
 
 @media (hover: hover) and (pointer: fine) {
   .btn-primary:hover {
-    background-color: var(--terracotta-light);
+    background-color: var(--accent-hover);
   }
 }
 
@@ -353,10 +357,10 @@ h1, h2, h3 {
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .btn-outline-terracotta:hover {
-    background-color: var(--terracotta);
+  .btn-outline-accent:hover {
+    background-color: var(--accent);
     color: #fff;
-    border-color: var(--terracotta);
+    border-color: var(--accent);
   }
 }
 

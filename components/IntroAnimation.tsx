@@ -103,13 +103,13 @@ export default function IntroAnimation() {
             </span>
           ))}
 
-          {/* Blinking terracotta cursor — inline, sits after last typed character */}
+          {/* Blinking accent cursor — inline, sits after last typed character */}
           <motion.span
             style={{
               display: 'inline-block',
               width: '2px',
               height: '0.7em',
-              backgroundColor: '#C1522A',
+              backgroundColor: 'var(--accent-on-dark)',
               marginLeft: '0.1em',
               flexShrink: 0,
               alignSelf: 'center',

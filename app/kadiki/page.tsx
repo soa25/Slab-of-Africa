@@ -36,7 +36,7 @@ export default function KadikiPage() {
       <section className="pt-36 md:pt-44 pb-32 px-6 md:px-16 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_40%] lg:grid-rows-[auto_1fr] lg:gap-x-16">
         {/* Heading and subheading: top of left column */}
         <div className="lg:col-start-1 lg:row-start-1">
-        <p className="section-label mb-4" style={{ color: 'var(--terracotta)' }}>Coming soon</p>
+        <p className="section-label mb-4" style={{ color: 'var(--accent)' }}>Coming soon</p>
         <ScrollReveal>
           <h1
             className="font-kadiki text-charcoal"

@@ -68,14 +68,14 @@ export default function ExhibitionBanner() {
             fontSize: '0.65rem',
             letterSpacing: '0.18em',
             textTransform: 'uppercase',
-            color: '#C1522A',
+            color: 'var(--accent-on-dark)',
             fontWeight: 400,
             whiteSpace: 'nowrap',
           }}
         >
           View Exhibition →
         </Link>
-        <style>{`.exhibition-banner-link { transition: color 0.2s ease; } .exhibition-banner-link:hover { color: #D4714A !important; }`}</style>
+        <style>{`.exhibition-banner-link { transition: color 0.2s ease; } .exhibition-banner-link:hover { color: var(--accent-on-dark-hover) !important; }`}</style>
       </div>
     </div>
   )

@@ -59,7 +59,7 @@ function DesktopNavLink({
   hoveredLink: string | null
   onHover: (href: string | null) => void
 }) {
-  const accentColor = '#C1522A'
+  const accentColor = isDarkPage ? 'var(--accent-on-dark)' : 'var(--accent)'
   const isHovered = hoveredLink === href
   const showUnderline = isActive || isHovered
 
@@ -121,7 +121,8 @@ function MobileNavLink({
   isActive: boolean
   onClose: () => void
 }) {
-  const accentColor = '#C1522A'
+  // The mobile menu is always dark
+  const accentColor = 'var(--accent-on-dark)'
 
   return (
     <motion.li

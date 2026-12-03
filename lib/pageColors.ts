@@ -14,7 +14,7 @@ export const PAGE_PALETTES: Record<string, PagePalette> = {
   '/': {
     bg: '#F5E8D2',      // warm golden linen
     ctaBg: '#F8EFDF',   // lighter warm cream
-    accent: '#C1522A',  // terracotta
+    accent: 'var(--accent-on-dark)',  // site accent (shown on the dark mobile menu)
     isDark: false,
   },
   '/collection': {

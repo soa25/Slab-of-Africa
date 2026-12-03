@@ -210,7 +210,7 @@ function Lightbox({
                     display: 'inline-block', marginTop: '0.65rem',
                     fontFamily: 'var(--font-jost)', fontSize: '0.68rem',
                     letterSpacing: '0.2em', textTransform: 'uppercase',
-                    color: 'var(--terracotta)', fontWeight: 400,
+                    color: 'var(--accent-on-dark)', fontWeight: 400,
                   }}>
                     Sold
                   </span>
@@ -221,7 +221,7 @@ function Lightbox({
                       display: 'inline-block', marginTop: '0.65rem',
                       fontFamily: 'var(--font-jost)', fontSize: '0.68rem',
                       letterSpacing: '0.2em', textTransform: 'uppercase',
-                      color: 'var(--terracotta)', fontWeight: 400,
+                      color: 'var(--accent-on-dark)', fontWeight: 400,
                       textDecoration: 'none',
                       transition: 'opacity 0.2s ease, text-decoration 0.2s ease',
                     }}
@@ -362,7 +362,7 @@ function Lightbox({
                   ...(single ? { textShadow: '0 1px 3px rgba(0,0,0,0.85)' } : {}),
                   fontFamily: 'var(--font-jost)', fontSize: '0.68rem',
                   letterSpacing: '0.2em', textTransform: 'uppercase',
-                  color: 'var(--terracotta)', fontWeight: 400,
+                  color: 'var(--accent-on-dark)', fontWeight: 400,
                 }}
               >
                 Sold
@@ -376,7 +376,7 @@ function Lightbox({
                   ...(single ? { textShadow: '0 1px 3px rgba(0,0,0,0.85)' } : {}),
                   fontFamily: 'var(--font-jost)', fontSize: '0.68rem',
                   letterSpacing: '0.2em', textTransform: 'uppercase',
-                  color: 'var(--terracotta)', fontWeight: 400,
+                  color: 'var(--accent-on-dark)', fontWeight: 400,
                   textDecoration: 'none',
                   transition: 'opacity 0.2s ease, text-decoration 0.2s ease',
                 }}
@@ -503,7 +503,7 @@ const ArtworkCard = memo(function ArtworkCard({
 function CardCaption({ artwork }: { artwork: Artwork }) {
   return (
     <div className="pt-3 md:pt-5 break-words">
-      <h3 className="font-display text-charcoal group-hover:text-terracotta transition-colors duration-300 text-[0.95rem] leading-snug md:text-[clamp(1.1rem,1.5vw,1.6rem)] md:leading-normal">
+      <h3 className="font-display text-charcoal group-hover:text-accent transition-colors duration-300 text-[0.95rem] leading-snug md:text-[clamp(1.1rem,1.5vw,1.6rem)] md:leading-normal">
         {artwork.title}
       </h3>
       {artwork.artist && <p className="font-body text-muted mt-1 md:mt-1.5 text-[0.75rem] md:text-sm">— {artwork.artist}</p>}
@@ -541,7 +541,7 @@ function CardCaption({ artwork }: { artwork: Artwork }) {
             fontSize: '0.68rem',
             letterSpacing: '0.2em',
             textTransform: 'uppercase',
-            color: 'var(--terracotta)',
+            color: 'var(--accent)',
             fontWeight: 400,
           }}
         >
@@ -563,7 +563,7 @@ function CardCaption({ artwork }: { artwork: Artwork }) {
             fontSize: '0.68rem',
             letterSpacing: '0.2em',
             textTransform: 'uppercase',
-            color: 'var(--terracotta)',
+            color: 'var(--accent)',
             fontWeight: 400,
             textDecoration: 'none',
             transition: 'opacity 0.2s ease, text-decoration 0.2s ease',
@@ -742,10 +742,10 @@ export default function HomePage() {
         {/* View Full Collection — centered below grid */}
         <ScrollReveal>
           <div className="flex flex-col items-center gap-4 mt-16 md:mt-20">
-            <Link href="/collection" className="btn-outline btn-outline-terracotta" style={{ borderColor: 'var(--charcoal)' }}>
+            <Link href="/collection" className="btn-outline btn-outline-accent" style={{ borderColor: 'var(--charcoal)' }}>
               View Full Collection
             </Link>
-            <Link href="/artists" className="btn-outline btn-outline-terracotta" style={{ borderColor: 'var(--charcoal)' }}>
+            <Link href="/artists" className="btn-outline btn-outline-accent" style={{ borderColor: 'var(--charcoal)' }}>
               The Artists
             </Link>
           </div>
@@ -779,10 +779,10 @@ export default function HomePage() {
               the hands of the carver, the silence of centuries."
             </blockquote>
           </ScrollReveal>
-          <p className="section-label mt-8 text-terracotta">Slab of Africa</p>
+          <p className="section-label mt-8 text-accent">Slab of Africa</p>
           <ScrollReveal delay={0.1}>
             <p className="font-body text-muted text-sm mt-4">
-              <a href="/about" className="link-underline" style={{ color: 'inherit', transition: 'color 0.25s ease' }} onMouseEnter={e => { if (canHover()) e.currentTarget.style.color = 'var(--terracotta)' }} onMouseLeave={e => (e.currentTarget.style.color = 'inherit')}>Learn about the Shona sculpture tradition</a>
+              <a href="/about" className="link-underline" style={{ color: 'inherit', transition: 'color 0.25s ease' }} onMouseEnter={e => { if (canHover()) e.currentTarget.style.color = 'var(--accent)' }} onMouseLeave={e => (e.currentTarget.style.color = 'inherit')}>Learn about the Shona sculpture tradition</a>
             </p>
           </ScrollReveal>
         </div>
