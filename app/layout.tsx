@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Cormorant, Cormorant_Garamond, Jost } from 'next/font/google'
+import localFont from 'next/font/local'
 import './globals.css'
 import Navigation from '@/components/Navigation'
 import ExhibitionBanner from '@/components/ExhibitionBanner'
@@ -14,27 +14,43 @@ import { SITE_URL, pageMetadata } from '@/lib/seo'
 const HOME_DESCRIPTION =
   'Hand-carved Shona stone sculpture from Zimbabwe in springstone, serpentine and green opal, for collectors across the United States. Based in San Francisco, CA.'
 
-const cormorant = Cormorant({
-  subsets: ['latin'],
+// Fonts are self-hosted (app/fonts, licence in app/fonts/OFL.txt) instead of fetched from Google at build time.
+// They're the same Latin variable files Google served, declared at the same weights as before, so nothing looks different.
+// One file per font: each weight below points at it, and the browser downloads it once.
+const cormorant = localFont({
+  src: [
+    { path: './fonts/cormorant-latin-wght.woff2', weight: '300', style: 'normal' },
+    { path: './fonts/cormorant-latin-wght.woff2', weight: '400', style: 'normal' },
+    { path: './fonts/cormorant-latin-wght.woff2', weight: '500', style: 'normal' },
+    { path: './fonts/cormorant-latin-wght.woff2', weight: '600', style: 'normal' },
+    { path: './fonts/cormorant-latin-wght.woff2', weight: '700', style: 'normal' },
+  ],
   variable: '--font-cormorant',
-  weight: ['300', '400', '500', '600', '700'],
   display: 'swap',
+  adjustFontFallback: 'Times New Roman',
 })
 
 // Kadiki heading + nav link. Swap the font here; everything uses --font-kadiki
-const kadiki = Cormorant_Garamond({
-  subsets: ['latin'],
+const kadiki = localFont({
+  src: [
+    { path: './fonts/cormorant-garamond-italic-latin-wght.woff2', weight: '300', style: 'italic' },
+    { path: './fonts/cormorant-garamond-italic-latin-wght.woff2', weight: '500', style: 'italic' },
+  ],
   variable: '--font-kadiki',
-  weight: ['300', '500'],
-  style: ['italic'],
   display: 'swap',
+  adjustFontFallback: 'Times New Roman',
 })
 
-const jost = Jost({
-  subsets: ['latin'],
+const jost = localFont({
+  src: [
+    { path: './fonts/jost-latin-wght.woff2', weight: '300', style: 'normal' },
+    { path: './fonts/jost-latin-wght.woff2', weight: '400', style: 'normal' },
+    { path: './fonts/jost-latin-wght.woff2', weight: '500', style: 'normal' },
+    { path: './fonts/jost-latin-wght.woff2', weight: '600', style: 'normal' },
+  ],
   variable: '--font-jost',
-  weight: ['300', '400', '500', '600'],
   display: 'swap',
+  adjustFontFallback: 'Arial',
 })
 
 export const metadata: Metadata = {
