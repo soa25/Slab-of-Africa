@@ -34,7 +34,7 @@ export default function Footer() {
               SLAB OF AFRICA
             </p>
             <p className="font-body text-xs tracking-widest uppercase" style={{ color: mutedColor }}>
-              Shona Stone Sculpture · San Francisco
+              Shona Stone Sculpture
             </p>
           </div>
 
