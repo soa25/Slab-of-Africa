@@ -306,7 +306,7 @@ function ArtFairMontRow() {
 // ─── Entry 3 — West Portal Gallery, expands inline ────────────────────────
 // Bio mirrors Gift Rusere's entry on the Artists page
 // Works on show — pulled from the collection so photos stay in sync
-const WEST_PORTAL_WORKS = ['Bonded Souls', 'Infinity', 'Unfolding', "Dancer's Turn"]
+const WEST_PORTAL_WORKS = ['Unfolding', 'Infinity', 'Bonded Souls', "Dancer's Turn"]
   .map(title => collection.find(w => w.title === title))
   .filter((w): w is NonNullable<typeof w> => Boolean(w))
 
