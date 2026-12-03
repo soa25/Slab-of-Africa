@@ -403,7 +403,7 @@ export const recentAdditions: Artwork[] = [
     aspectRatio: 'landscape',
     description: 'Placeholder description for this work.',
     images: ['/images/recent/the-embrace.jpg'],
-    price: 3500,
+    price: 4500,
     layout: 'feature',
   },
   // 26
