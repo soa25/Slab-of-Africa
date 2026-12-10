@@ -41,6 +41,15 @@ const kadiki = localFont({
   adjustFontFallback: 'Times New Roman',
 })
 
+// The /journal page heading. Not preloaded, so other pages don't download it
+const ebGaramondItalic = localFont({
+  src: [{ path: './fonts/eb-garamond-italic-latin-wght.woff2', weight: '400', style: 'italic' }],
+  variable: '--font-eb-garamond',
+  display: 'swap',
+  preload: false,
+  adjustFontFallback: 'Times New Roman',
+})
+
 const jost = localFont({
   src: [
     { path: './fonts/jost-latin-wght.woff2', weight: '300', style: 'normal' },
@@ -140,7 +149,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${cormorant.variable} ${kadiki.variable} ${jost.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${kadiki.variable} ${ebGaramondItalic.variable} ${jost.variable}`}>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
