@@ -345,22 +345,19 @@ export const recentAdditions: Artwork[] = [
   },
   // 22
   {
-    id: 5,
-    title: 'Trusting',
-    artist: 'Bywell Sango',
-    material: 'Dolomite',
-    size: '26.5 × 9 in',
-    year: 2024,
-    image: '/images/recent/Trusting.jpg',
+    id: 120,
+    title: 'Unfolding',
+    artist: 'Gift Rusere',
+    material: 'Springstone',
+    size: '8.5 × 7 in',
+    image: '/images/recent/unfolding-springstone-gift.jpg',
     aspectRatio: 'portrait',
-    sold: true,
     description: 'Placeholder description for this work.',
     images: [
-      '/images/recent/Trusting.jpg',
-      '/images/recent/Trusting/DSC_0182.jpg',
-      '/images/recent/Trusting/DSC_0183.jpg',
-      '/images/recent/Trusting/DSC_0184.jpg',
+      '/images/recent/unfolding-springstone-gift.jpg',
+      '/images/recent/unfolding/unfolding-springstone-side-gift.jpg',
     ],
+    fit: 'cover',
   },
   // 23
   {
@@ -447,19 +444,22 @@ export const recentAdditions: Artwork[] = [
   },
   // 29
   {
-    id: 120,
-    title: 'Unfolding',
-    artist: 'Gift Rusere',
-    material: 'Springstone',
-    size: '8.5 × 7 in',
-    image: '/images/recent/unfolding-springstone-gift.jpg',
+    id: 5,
+    title: 'Trusting',
+    artist: 'Bywell Sango',
+    material: 'Dolomite',
+    size: '26.5 × 9 in',
+    year: 2024,
+    image: '/images/recent/Trusting.jpg',
     aspectRatio: 'portrait',
+    sold: true,
     description: 'Placeholder description for this work.',
     images: [
-      '/images/recent/unfolding-springstone-gift.jpg',
-      '/images/recent/unfolding/unfolding-springstone-side-gift.jpg',
+      '/images/recent/Trusting.jpg',
+      '/images/recent/Trusting/DSC_0182.jpg',
+      '/images/recent/Trusting/DSC_0183.jpg',
+      '/images/recent/Trusting/DSC_0184.jpg',
     ],
-    fit: 'cover',
   },
   // 30
   {
