@@ -160,7 +160,7 @@ The best way to understand this work is to stand next to it. Photographs flatten
 
 If you can travel to Zimbabwe, you can see the work where it began and watch it being made.
 
-- **[National Gallery of Zimbabwe](https://nationalgallery.co.zw/aboutUs.html), Harare.** The birthplace of the modern movement. The gallery opened in 1957, and its Workshop School trained many of the first generation of sculptors. Its collection traces the movement from those early carvings to today.
+- **[National Gallery of Zimbabwe](https://nationalgallery.co.zw/), Harare.** The birthplace of the modern movement. The gallery opened in 1957, and its Workshop School trained many of the first generation of sculptors. Its collection traces the movement from those early carvings to today.
 - **Chapungu Sculpture Park, Harare.** An outdoor museum set in about 15 acres of gardens, with work by early masters and artists from Tengenenge, plus an indoor gallery of contemporary pieces. It offers guided tours and makes an easy half day from the city centre.
 - **Tengenenge.** The working sculpture community founded in 1966, about 150 km north of Harare. More than a hundred sculptors carve here in an open air setting, often across several generations of the same family. Most visitors come for the day, and simple overnight stays are possible.
 
@@ -214,6 +214,6 @@ Shaan is the founder of Slab of Africa, a collective bringing contemporary Zimba
 ## Further reading
 
 - [Works collected by Frank McEwen, British Museum](https://www.britishmuseum.org/collection/search?agent=Frank+McEwen)
-- [About the National Gallery of Zimbabwe](https://nationalgallery.co.zw/aboutUs.html)
+- [About the National Gallery of Zimbabwe](https://nationalgallery.co.zw/)
 - [Airport Art program, Hartsfield-Jackson Atlanta International Airport](https://atl.com/about-atl/airport-art-program)
 - Celia Winter-Irving, *Stone Sculpture in Zimbabwe* (Roblaw Publishers, Harare, 1991)
