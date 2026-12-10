@@ -2,9 +2,10 @@
 
 import { useState, type FormEvent } from 'react'
 import KadikiWord from './KadikiWord'
+import { FORMSPREE_ENDPOINT } from '@/lib/formspree'
 
-// Same Formspree endpoint as the Inquire page; `source` tells these apart from inquiries
-const FORMSPREE_URL = 'https://formspree.io/f/mdawboko'
+// Same Formspree endpoint as the Inquire page (lib/formspree.ts); `source` tells these apart from inquiries
+const FORMSPREE_URL = FORMSPREE_ENDPOINT
 
 export default function WaitlistForm() {
   const [email, setEmail] = useState('')
