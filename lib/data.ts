@@ -199,9 +199,9 @@ export const recentAdditions: Artwork[] = [
     size: '14.5 × 13 × 7 in',
     image: '/images/recent/elder-phillip.jpg',
     aspectRatio: 'portrait',
+    sold: true,
     description: 'Placeholder description for this work.',
     images: ['/images/recent/elder-phillip.jpg'],
-    price: 3000,
   },
   // 12
   {
