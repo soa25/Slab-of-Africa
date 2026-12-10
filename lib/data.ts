@@ -447,14 +447,19 @@ export const recentAdditions: Artwork[] = [
   },
   // 29
   {
-    id: 105,
-    title: 'Abstract',
-    artist: 'Farayi Nyakanyanza',
-    material: 'Leopard Stone',
-    image: '/images/recent/abstract-leopard-stone.jpg',
+    id: 120,
+    title: 'Unfolding',
+    artist: 'Gift Rusere',
+    material: 'Springstone',
+    size: '8.5 × 7 in',
+    image: '/images/recent/unfolding-springstone-gift.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
-    images: ['/images/recent/abstract-leopard-stone.jpg'],
+    images: [
+      '/images/recent/unfolding-springstone-gift.jpg',
+      '/images/recent/unfolding/unfolding-springstone-side-gift.jpg',
+    ],
+    fit: 'cover',
   },
   // 30
   {
@@ -748,19 +753,14 @@ export const recentAdditions: Artwork[] = [
   },
   // 51
   {
-    id: 120,
-    title: 'Unfolding',
-    artist: 'Gift Rusere',
-    material: 'Springstone',
-    size: '8.5 × 7 in',
-    image: '/images/recent/unfolding-springstone-gift.jpg',
+    id: 105,
+    title: 'Abstract',
+    artist: 'Farayi Nyakanyanza',
+    material: 'Leopard Stone',
+    image: '/images/recent/abstract-leopard-stone.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
-    images: [
-      '/images/recent/unfolding-springstone-gift.jpg',
-      '/images/recent/unfolding/unfolding-springstone-side-gift.jpg',
-    ],
-    fit: 'cover',
+    images: ['/images/recent/abstract-leopard-stone.jpg'],
   },
 ]
 
