@@ -178,7 +178,7 @@ export default function RootLayout({
           {/* Page content */}
           <main>{children}</main>
 
-          {/* Footer — hidden on /collection, see components/ConditionalFooter.tsx */}
+          {/* Footer — hidden on /collection and /kadiki, see components/ConditionalFooter.tsx */}
           <ConditionalFooter />
         </SmoothScrollProvider>
         </MotionProvider>
