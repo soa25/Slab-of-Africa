@@ -762,22 +762,6 @@ export const recentAdditions: Artwork[] = [
     ],
     fit: 'cover',
   },
-  // 52
-  {
-    id: 121,
-    title: 'Close Hold',
-    artist: 'Gift Rusere',
-    material: 'Springstone',
-    size: '13 × 12 in',
-    image: '/images/recent/close-hold-springstone-gift.jpg',
-    aspectRatio: 'portrait',
-    description: 'Placeholder description for this work.',
-    images: [
-      '/images/recent/close-hold-springstone-gift.jpg',
-      '/images/recent/close-hold/close-hold-springstone-side-gift.jpg',
-    ],
-    fit: 'cover',
-  },
 ]
 
 export const collectionWorks: Artwork[] = [
