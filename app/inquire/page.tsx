@@ -4,6 +4,7 @@ import { useState, FormEvent } from 'react'
 import { motion } from 'framer-motion'
 import { recentAdditions } from '@/lib/data'
 import ScrollReveal from '@/components/ScrollReveal'
+import { FORMSPREE_ENDPOINT } from '@/lib/formspree'
 
 const WHATSAPP = '19253268551'
 
@@ -31,7 +32,7 @@ export default function InquirePage() {
     const artwork = piece
       ? `${piece.title} — ${[piece.artist, piece.material].filter(Boolean).join(', ')} (#${piece.id})`
       : ''
-    await fetch('https://formspree.io/f/mdawboko', {
+    await fetch(FORMSPREE_ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify({ ...formState, artwork }),

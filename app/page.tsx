@@ -8,6 +8,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { recentAdditions } from '@/lib/data'
 import ScrollReveal from '@/components/ScrollReveal'
 import HomeHeadline from '@/components/HomeHeadline'
+import EmailSignup from '@/components/EmailSignup'
 
 type Artwork = (typeof recentAdditions)[0]
 
@@ -757,6 +758,13 @@ export default function HomePage() {
             <Link href="/inquire" className="btn-primary">
               Inquire
             </Link>
+          </div>
+        </ScrollReveal>
+
+        {/* Email list signup, after the Recent Work grid */}
+        <ScrollReveal>
+          <div className="mt-20 md:mt-28">
+            <EmailSignup centered />
           </div>
         </ScrollReveal>
       </section>

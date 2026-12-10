@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { getPalette } from '@/lib/pageColors'
+import EmailSignup from './EmailSignup'
 
 export default function Footer() {
   const pathname = usePathname()
@@ -60,6 +61,10 @@ export default function Footer() {
               </a>
             ))}
           </div>
+        </div>
+
+        <div className="mt-12">
+          <EmailSignup tone={isDark ? 'dark' : 'light'} compact />
         </div>
 
         <div style={{ width: '100%', height: '1px', backgroundColor: borderColor, margin: '2.5rem 0 1.5rem' }} />
