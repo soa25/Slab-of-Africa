@@ -18,14 +18,26 @@ export default function Footer() {
   const onStone     = pathname === '/artists' || pathname === '/exhibits'
   const hoverColor  = isDark ? 'var(--accent-on-dark-hover)' : onStone ? 'var(--accent-text-on-stone)' : 'var(--accent-text)'
 
+  const footerStyle: React.CSSProperties = {
+    backgroundColor: footerBg,
+    borderTop: `1px solid ${borderColor}`,
+    transition: 'background-color 0.55s ease, border-color 0.55s ease',
+  }
+
   return (
+    <>
+    {/* Phones: a slim footer with just the email signup */}
+    <footer
+      className="md:hidden px-6 pt-12"
+      style={{ ...footerStyle, paddingBottom: 'calc(3rem + env(safe-area-inset-bottom, 0px))' }}
+    >
+      <EmailSignup tone={isDark ? 'dark' : 'light'} compact />
+    </footer>
+
+    {/* Tablet and desktop: the full footer */}
     <footer
       className="hidden md:block"
-      style={{
-        backgroundColor: footerBg,
-        borderTop: `1px solid ${borderColor}`,
-        transition: 'background-color 0.55s ease, border-color 0.55s ease',
-      }}
+      style={footerStyle}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-10 py-12 md:py-16">
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
@@ -74,5 +86,6 @@ export default function Footer() {
         </p>
       </div>
     </footer>
+    </>
   )
 }
