@@ -450,7 +450,7 @@ function WestPortalRow() {
                           fontSize: '0.68rem',
                           letterSpacing: '0.2em',
                           textTransform: 'uppercase',
-                          color: 'var(--accent-text)',
+                          color: 'var(--accent-text-on-stone)',
                           fontWeight: 400,
                         }}
                       >

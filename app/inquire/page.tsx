@@ -14,9 +14,9 @@ const D = {
   textMuted:   '#B0A090',
   textFaint:   '#7A6A5A',
   border:      'rgba(255,255,255,0.08)',
-  borderFocus: '#C8AE96',
+  borderFocus: 'var(--accent-on-dark)',
   accent:      'var(--accent-on-dark)',
-  accentLight: '#C8AE96',
+  accentLight: 'var(--accent-on-dark-hover)',
 }
 
 export default function InquirePage() {

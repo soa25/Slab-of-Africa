@@ -9,13 +9,13 @@
   --charcoal: #1C1917;
   --dark: #0C0A09;
   /* Accent: the one place to change it. Used for hover states, thin underlines and rules, the active nav item and Sold/Inquire labels.
-     All shades are the same slate hue. Text shades keep at least 4.5:1 contrast on the backgrounds they sit on. */
-  --accent: #2F3E4E;               /* slate: thin lines, hover effects and fills on light backgrounds */
-  --accent-hover: #435669;         /* filled button hover on light backgrounds (white text stays readable) */
-  --accent-text: #2F3E4E;          /* text and links on cream and linen backgrounds */
-  --accent-text-on-stone: #2F3E4E; /* hover text on the greige Artists and Exhibits pages */
-  --accent-on-dark: #8FA3B8;       /* text, lines and dots on dark backgrounds */
-  --accent-on-dark-hover: #B0C0D0; /* hover text on dark backgrounds, including the green Marin page */
+     All shades are the same walnut hue. Text shades keep at least 4.5:1 contrast on the backgrounds they sit on. */
+  --accent: #6B4E3D;               /* walnut: thin lines, hover effects and fills on light backgrounds */
+  --accent-hover: #80604C;         /* filled button hover on light backgrounds (white text 5.7:1) */
+  --accent-text: #6B4E3D;          /* text and links on cream and linen backgrounds (5.2:1 or more) */
+  --accent-text-on-stone: #4E372B; /* text on the greige Artists, Exhibits and Collection backgrounds (4.9:1 or more) */
+  --accent-on-dark: #C4A68A;       /* text, lines and dots on dark backgrounds (5.2:1 or more) */
+  --accent-on-dark-hover: #DCC6B0; /* hover text on dark backgrounds, including the green Marin page */
   --stone: #9A8A7A;
   --muted: #6E5F52;
   --border: #E5DDD4;
