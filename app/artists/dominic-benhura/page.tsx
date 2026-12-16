@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import { recentAdditions } from '@/lib/data'
 import { ARTISTS } from '@/lib/artists'
 import { pageMetadata, SITE_URL } from '@/lib/seo'
@@ -11,6 +12,25 @@ import { LightboxProvider, ArtworkCard } from '@/components/ArtworkGallery'
 const NAME = 'Dominic Benhura'
 const SLUG = 'dominic-benhura'
 const PATH = `/artists/${SLUG}`
+
+// Photos of him, top to bottom
+const PHOTOS = [
+  {
+    src: '/images/artists/dominic/dominic-benhura-1.jpg',
+    width: 1500,
+    height: 2000,
+    alt: "Dominic Benhura and Shaan standing outdoors in Dominic's home studio, where he gives up-and-coming artists space to work",
+  },
+  {
+    src: '/images/artists/dominic/dominic-benhura-2.jpg',
+    width: 678,
+    height: 452,
+    alt: 'Portrait of Dominic Benhura in a white shirt with his arms folded, standing between two of his stone sculptures of figures lifting children',
+  },
+]
+// Two equal columns; photo 1 sets the height at its natural ratio, so the pair is capped by limiting its width:
+// at most 32rem tall on tablet and desktop, and the smaller of 24rem or 60% of the screen height on phones
+const RATIO_1 = PHOTOS[0].width / PHOTOS[0].height
 
 const artist = ARTISTS.find(a => a.slug === SLUG)!
 const works = recentAdditions.filter(a => a.artist === NAME && !a.sold)
@@ -70,12 +90,42 @@ export default function ArtistPage() {
             </h1>
           </ScrollReveal>
           <div className="divider mt-10" />
-          <p
-            className="font-body text-charcoal leading-relaxed mt-10"
-            style={{ fontSize: '0.95rem', maxWidth: '42rem' }}
-          >
-            {artist.bio}
-          </p>
+          {/* Phone (under 600px): photo pair above the bio. Wider: bio left, photo pair right (about half), top-aligned. */}
+          <div className="mt-10 flex flex-col gap-8 min-[600px]:grid min-[600px]:grid-cols-2 min-[600px]:items-start min-[600px]:gap-10 md:gap-16">
+            <div
+              className="grid grid-cols-2 gap-3 w-full mx-auto max-w-[calc(2*min(24rem,60svh)*var(--ratio)+0.75rem)] min-[600px]:order-2 min-[600px]:mx-0 min-[600px]:max-w-[calc(2*32rem*var(--ratio)+0.75rem)]"
+              style={{ '--ratio': RATIO_1 } as React.CSSProperties}
+            >
+              {/* Photo 1: whole photo, natural ratio; it sets the height of the pair */}
+              <Image
+                src={PHOTOS[0].src}
+                alt={PHOTOS[0].alt}
+                width={PHOTOS[0].width}
+                height={PHOTOS[0].height}
+                sizes="(max-width: 599px) 50vw, 25vw"
+                priority
+                className="block w-full h-auto"
+              />
+              {/* Photo 2: fills the same height, cropped at the sides with him kept in the middle */}
+              <div className="relative">
+                <Image
+                  src={PHOTOS[1].src}
+                  alt={PHOTOS[1].alt}
+                  fill
+                  sizes="(max-width: 599px) 50vw, 25vw"
+                  priority
+                  className="object-cover"
+                  style={{ objectPosition: '52% 50%' }}
+                />
+              </div>
+            </div>
+            <p
+              className="font-body text-charcoal leading-relaxed min-[600px]:order-1"
+              style={{ fontSize: '0.95rem', maxWidth: '42rem' }}
+            >
+              {artist.bio}
+            </p>
+          </div>
         </section>
 
         {/* Available works: the homepage cards, grid and lightbox */}
