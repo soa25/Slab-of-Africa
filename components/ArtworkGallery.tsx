@@ -462,7 +462,7 @@ export const ArtworkCard = memo(function ArtworkCard({
           alt={artwork.photoLabels?.[activeIndex] ? `${describe(artwork)}, ${artwork.photoLabels[activeIndex]}` : describe(artwork)}
           title={describe(artwork)}
           fill
-          className={`${artwork.fit === 'cover' ? 'object-cover object-center' : 'object-contain'} transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]`}
+          className={`${(artwork.photoFits?.[activeIndex] || artwork.fit) === 'cover' ? 'object-cover object-center' : 'object-contain'} transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]`}
           priority={priority}
           loading={!priority && eager ? 'eager' : undefined}
           sizes={CARD_SIZES}

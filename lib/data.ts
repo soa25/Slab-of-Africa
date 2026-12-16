@@ -21,6 +21,7 @@ export interface Artwork {
   alt?: string // overrides the automatic alt text (e.g. when size needs spelling out)
   sizeDescription?: string // spelled-out size for structured data when `size` isn't a measurement
   photoLabels?: string[] // per-photo alt text addition, matched to `images` by position ('' = none)
+  photoFits?: ('' | 'contain' | 'cover')[] // per-photo card fit, matched to `images` by position ('' = the piece's `fit`); the lightbox always shows the whole photo
 }
 
 export interface Artist {
@@ -57,7 +58,13 @@ export const recentAdditions: Artwork[] = [
     image: '/images/recent/apple-of-my-eye-dominic.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
-    images: ['/images/recent/apple-of-my-eye-dominic.jpg'],
+    images: [
+      '/images/recent/apple-of-my-eye-dominic.jpg',
+      '/images/recent/apple-of-my-eye-dominic-garden.jpg',
+      '/images/recent/apple-of-my-eye-dominic-garden-2.jpg',
+    ],
+    photoLabels: ['', 'shown in a garden', 'shown in a garden, second view'],
+    photoFits: ['', 'cover', 'cover'],
   },
   // 2
   {
@@ -115,7 +122,12 @@ export const recentAdditions: Artwork[] = [
     image: '/images/recent/happiness-dominic.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
-    images: ['/images/recent/happiness-dominic.jpg'],
+    images: [
+      '/images/recent/happiness-dominic.jpg',
+      '/images/recent/happiness-dominic-garden.jpg',
+    ],
+    photoLabels: ['', 'shown in a garden'],
+    photoFits: ['', 'cover'],
   },
   // 6
   {
@@ -245,7 +257,13 @@ export const recentAdditions: Artwork[] = [
     image: '/images/recent/dancing-away-dominic.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
-    images: ['/images/recent/dancing-away-dominic.jpg'],
+    images: [
+      '/images/recent/dancing-away-dominic.jpg',
+      '/images/recent/dancing-away-dominic-garden.jpg',
+      '/images/recent/dancing-away-dominic-garden-2.jpg',
+    ],
+    photoLabels: ['', 'shown in a garden', 'shown in a garden, second view'],
+    photoFits: ['', 'cover', 'cover'],
   },
   // 15
   {
@@ -414,7 +432,12 @@ export const recentAdditions: Artwork[] = [
     image: '/images/recent/Joyous-moment-dominic.jpg',
     aspectRatio: 'square',
     description: 'Placeholder description for this work.',
-    images: ['/images/recent/Joyous-moment-dominic.jpg'],
+    images: [
+      '/images/recent/Joyous-moment-dominic.jpg',
+      '/images/recent/joyous-moment-dominic-garden.jpg',
+    ],
+    photoLabels: ['', 'shown in a garden'],
+    photoFits: ['', 'cover'],
   },
   // 27
   {
@@ -508,7 +531,13 @@ export const recentAdditions: Artwork[] = [
     image: '/images/recent/relaxing-with-mum-dominic.jpg',
     aspectRatio: 'landscape',
     description: 'Placeholder description for this work.',
-    images: ['/images/recent/relaxing-with-mum-dominic.jpg'],
+    images: [
+      '/images/recent/relaxing-with-mum-dominic.jpg',
+      '/images/recent/relaxing-with-mum-dominic-garden.jpg',
+      '/images/recent/relaxing-with-mum-dominic-garden-2.jpg',
+    ],
+    photoLabels: ['', 'shown beside a pond in a garden', 'shown beside a pond in a garden, second view'],
+    photoFits: ['', 'cover', 'cover'],
   },
   // 33
   {
@@ -534,7 +563,12 @@ export const recentAdditions: Artwork[] = [
     image: '/images/recent/I-like-it-mum-dominic.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
-    images: ['/images/recent/I-like-it-mum-dominic.jpg'],
+    images: [
+      '/images/recent/I-like-it-mum-dominic.jpg',
+      '/images/recent/i-like-it-mum-dominic-garden.jpg',
+    ],
+    photoLabels: ['', 'shown in a garden'],
+    photoFits: ['', 'cover'],
   },
   // 35
   {
@@ -656,7 +690,12 @@ export const recentAdditions: Artwork[] = [
     image: '/images/recent/pat-cake-dominic.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
-    images: ['/images/recent/pat-cake-dominic.jpg'],
+    images: [
+      '/images/recent/pat-cake-dominic.jpg',
+      '/images/recent/pat-cake-dominic-garden.jpg',
+    ],
+    photoLabels: ['', 'shown in a garden'],
+    photoFits: ['', 'cover'],
   },
   // 44
   {
@@ -682,7 +721,12 @@ export const recentAdditions: Artwork[] = [
     image: '/images/recent/feeling-great-dominic.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
-    images: ['/images/recent/feeling-great-dominic.jpg'],
+    images: [
+      '/images/recent/feeling-great-dominic.jpg',
+      '/images/recent/feeling-great-dominic-garden.jpg',
+    ],
+    photoLabels: ['', 'shown in a garden'],
+    photoFits: ['', 'cover'],
   },
   // 46
   {
