@@ -436,8 +436,9 @@ function WestPortalRow() {
                       {work.title}
                     </p>
                     <p
-                      className="font-body mt-1"
-                      style={{ fontSize: '0.72rem', letterSpacing: '0.12em', textTransform: 'uppercase', color: CREAM.muted }}
+                      // Slightly smaller on phones (under 768px)
+                      className="font-body mt-1 text-[0.64rem] md:text-[0.72rem]"
+                      style={{ letterSpacing: '0.12em', textTransform: 'uppercase', color: CREAM.muted }}
                     >
                       {work.material}{work.size ? ` · ${work.size}` : ''}
                     </p>
