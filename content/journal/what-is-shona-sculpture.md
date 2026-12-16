@@ -104,13 +104,13 @@ Shona sculpture is often described in generations, each building on the last.
 
 **The next generation** carried the work into the decades after independence. Dominic Benhura is the best known of them internationally, with work at the British Museum and the Nelson Mandela Foundation. His figures are known for their lightness and movement, often with open spaces carved through solid stone. Tapfuma Gutsa, Agnes Nyanhongo and Gedion Nyanhongo are among the other sculptors who earned international recognition in this period.
 
-**Today's sculptors** are pushing the form further. Slab of Africa represents Gift Rusere, Bywell Sango, Itayi Mupumha, Lovemore Bonjisi, Philip Mlima, Graham Rugoyi, Wilberforce Chewa and Tafadzwa Tandi Mamvura, alongside Dominic Benhura.
+**Today's sculptors** are pushing the form further. Slab of Africa represents Gift Rusere, Bywell Sango, Itayi Mupumha, Lovemore Bonjisi, Philip Mlima, Graham Rugoyi, Wilberforce Chewa and Tafadzwa Tandi Mamvura, alongside [Dominic Benhura](/artists/dominic-benhura).
 
 ### Lovemore Bonjisi: a craft passed down
 
 Lovemore's story shows how this art form really moves from one generation to the next. It is rarely something people pick up by chance. He comes from a family of sculptors. Without a birth certificate he could not enrol in high school, so instead he spent his days in his uncle's workshop, learning the stone by watching and working alongside him. That workshop became his education, and he has gone on to become one of the most respected sculptors working in stone today.
 
-### Dominic Benhura: from a first sale at twelve to the world stage
+### [Dominic Benhura](/artists/dominic-benhura): from a first sale at twelve to the world stage
 
 Dominic grew up, like many Zimbabweans, in a family where money was tight. His father died before he was born, and he started school later than most children. He sold his first sculpture at the age of twelve. Today he is one of the most respected sculptors of the twenty first century, with work in collections around the world and international awards to his name. He still carves, and he gives back: he mentors younger artists and gives them space to work at his property in Harare. He is preparing several international exhibitions and building his own sculpture park in Zimbabwe.
 
