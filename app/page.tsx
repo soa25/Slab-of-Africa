@@ -504,7 +504,7 @@ const ArtworkCard = memo(function ArtworkCard({
 function CardCaption({ artwork }: { artwork: Artwork }) {
   return (
     <div className="pt-3 md:pt-5 break-words">
-      <h3 className="font-display text-charcoal group-hover:text-accent-text transition-colors duration-300 text-[0.95rem] leading-snug md:text-[clamp(1.1rem,1.5vw,1.6rem)] md:leading-normal">
+      <h3 className="font-display text-charcoal group-hover:text-accent-text group-hover:underline decoration-1 underline-offset-[0.18em] transition-colors duration-300 text-[0.95rem] leading-snug md:text-[clamp(1.1rem,1.5vw,1.6rem)] md:leading-normal">
         {artwork.title}
       </h3>
       {artwork.artist && <p className="font-body text-muted mt-1 md:mt-1.5 text-[0.75rem] md:text-sm">— {artwork.artist}</p>}

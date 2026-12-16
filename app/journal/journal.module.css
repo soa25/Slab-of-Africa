@@ -52,6 +52,9 @@
   color: var(--charcoal);
   overflow-wrap: break-word;
   transition: color 0.25s ease;
+  /* Hover underline: thin, set slightly below the letters */
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
 }
 
 .rowMeta {
@@ -98,7 +101,7 @@
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .row:hover .rowTitle { color: var(--accent); }
+  .row:hover .rowTitle { color: var(--accent); text-decoration-line: underline; }
 }
 
 .row:focus-visible {
@@ -106,7 +109,7 @@
   outline-offset: 4px;
 }
 
-.row:focus-visible .rowTitle { color: var(--accent); }
+.row:focus-visible .rowTitle { color: var(--accent); text-decoration-line: underline; }
 
 /* ─── Article ───────────────────────────────────────── */
 
@@ -121,7 +124,7 @@
   transition: color 0.25s ease;
 }
 
-.crumb:hover { color: var(--accent-text); }
+.crumb:hover { color: var(--accent-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; }
 
 .headline {
   font-family: var(--font-cormorant), Georgia, serif;

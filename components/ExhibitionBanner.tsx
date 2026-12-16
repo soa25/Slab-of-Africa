@@ -75,7 +75,7 @@ export default function ExhibitionBanner() {
         >
           View Exhibition →
         </Link>
-        <style>{`.exhibition-banner-link { transition: color 0.2s ease; } .exhibition-banner-link:hover { color: var(--accent-on-dark-hover) !important; }`}</style>
+        <style>{`.exhibition-banner-link { transition: color 0.2s ease; } .exhibition-banner-link:hover { color: var(--accent-on-dark-hover) !important; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.3em; }`}</style>
       </div>
     </div>
   )
