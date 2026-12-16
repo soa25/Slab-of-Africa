@@ -1,0 +1,165 @@
+/* Artist page bio: Markdown sections with photos floated into the text on tablet and desktop */
+
+.subtitle {
+  font-family: var(--font-jost), system-ui, sans-serif;
+  font-weight: 300;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  margin-top: 0.9rem;
+}
+
+.jump {
+  display: inline-block;
+  margin-top: 1.1rem;
+  /* 44px tap height without moving the text */
+  padding: 12px 0;
+  margin-bottom: -12px;
+  font-family: var(--font-jost), system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .jump:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.35em;
+  }
+}
+
+.bio {
+  max-width: 50rem;
+  font-family: var(--font-jost), system-ui, sans-serif;
+  font-weight: 300;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #2E2924;
+}
+
+/* Each section contains its own floated photo */
+.section {
+  display: flow-root;
+  padding-top: 3rem;
+}
+
+.section:first-child {
+  padding-top: 0;
+}
+
+.section h2 {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(1.75rem, 3.4vw, 2.3rem);
+  line-height: 1.15;
+  color: var(--charcoal);
+  margin: 0 0 1.25rem;
+}
+
+.body :global(p) {
+  margin: 0 0 1.35rem;
+}
+
+.body :global(p:last-child) {
+  margin-bottom: 0;
+}
+
+/* Pull quote: Cormorant Garamond Italic with a thin accent line beside it */
+.body :global(blockquote) {
+  margin: 2rem 0;
+  padding: 0.15rem 0 0.15rem 1.5rem;
+  border-left: 1px solid var(--accent);
+  font-family: var(--font-kadiki), Georgia, serif;
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(1.3rem, 2.2vw, 1.6rem);
+  line-height: 1.45;
+  color: var(--charcoal);
+}
+
+.body :global(blockquote p) {
+  margin: 0;
+}
+
+/* Photos: on phones full width of the text column, directly above their section */
+.photo {
+  margin: 0 0 1.75rem;
+}
+
+.photo img {
+  display: block;
+}
+
+/* Name block with the portrait: portrait above the name on phones, to its right from 600px */
+.header {
+  display: flex;
+  flex-direction: column;
+  max-width: 50rem;
+}
+
+.portrait {
+  order: -1;
+  width: 9rem;
+  margin: 0 0 1.5rem;
+}
+
+/* Cropped square around his face and shoulders */
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 52% 30%;
+}
+
+/* Whole photo at its natural ratio; on phones capped in height and centred */
+.whole img {
+  width: 100%;
+  height: auto;
+  max-width: calc(min(24rem, 60svh) * var(--ratio));
+  margin: 0 auto;
+}
+
+@media (min-width: 600px) {
+  .photo {
+    margin-top: 0.4rem; /* lines the photo top up with the heading's capital letters */
+    margin-bottom: 1rem;
+  }
+  .header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+  .portrait {
+    order: 0;
+    flex: none;
+    width: 10rem;
+    margin: 0;
+  }
+  .left {
+    float: left;
+    width: 40%;
+    margin-right: 2rem;
+  }
+  .whole img {
+    max-width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .portrait {
+    width: 13rem;
+  }
+}
+
+/* Leaves room for the fixed header when "View available works" jumps down */
+.target {
+  scroll-margin-top: 7rem;
+}

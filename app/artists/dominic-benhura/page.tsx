@@ -1,19 +1,22 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import { recentAdditions } from '@/lib/data'
-import { ARTISTS } from '@/lib/artists'
+import { getArtistBio } from '@/lib/artistBio'
 import { pageMetadata, SITE_URL } from '@/lib/seo'
 import { buildSculptureSchema } from '@/lib/sculptureSchema'
 import ScrollReveal from '@/components/ScrollReveal'
 import { LightboxProvider, ArtworkCard } from '@/components/ArtworkGallery'
+import styles from './bio.module.css'
 
-// One artist's page: name, the bio from the Artists page and every unsold piece of theirs on the homepage, in homepage order.
-// For another artist, copy this folder and change these three lines (and the description and share image below).
+// One artist's page: the extended bio from content/artists/, with photos set into it, and every unsold piece
+// of theirs on the homepage, in homepage order.
+// For another artist, copy this folder and change these lines, the photos, and the share image below.
 const NAME = 'Dominic Benhura'
 const SLUG = 'dominic-benhura'
 const PATH = `/artists/${SLUG}`
+const BIO = getArtistBio('dominic/dominic-benhura.md')
 
-// Photos of him, top to bottom
+// Photos of him, set into the bio beside the named section
 const PHOTOS = [
   {
     src: '/images/artists/dominic/dominic-benhura-1.jpg',
@@ -28,11 +31,12 @@ const PHOTOS = [
     alt: 'Portrait of Dominic Benhura in a white shirt with his arms folded, standing between two of his stone sculptures of figures lifting children',
   },
 ]
-// Two equal columns; photo 1 sets the height at its natural ratio, so the pair is capped by limiting its width:
-// at most 32rem tall on tablet and desktop, and the smaller of 24rem or 60% of the screen height on phones
-const RATIO_1 = PHOTOS[0].width / PHOTOS[0].height
+// Tablet and desktop: floated beside the section's text. Phones: full width, directly above the section.
+// The portrait (PHOTOS[1]) sits next to his name instead.
+const SECTION_PHOTOS: Record<string, { photo: (typeof PHOTOS)[number]; side: 'left' | 'right'; crop: boolean }> = {
+  'Dominic Studios': { photo: PHOTOS[0], side: 'left', crop: false }, // whole photo, uncropped
+}
 
-const artist = ARTISTS.find(a => a.slug === SLUG)!
 const works = recentAdditions.filter(a => a.artist === NAME && !a.sold)
 
 export const metadata: Metadata = pageMetadata({
@@ -40,7 +44,8 @@ export const metadata: Metadata = pageMetadata({
   // The root layout's template adds " | Slab of Africa"
   title: `${NAME} | Zimbabwean Stone Sculptor`,
   shareTitle: `${NAME} | Zimbabwean Stone Sculptor | Slab of Africa`,
-  description: 'Dominic Benhura, born in Murewa, Zimbabwe in 1968, is one of the premier stone sculptors in the world. See his available sculptures and inquire.',
+  // The bio's opening sentence, shortened: "Born in 1968 in the small Zimbabwean village of Murewa, Dominic Benhura is critically acclaimed as one of the premier stone sculptors in the world."
+  description: 'Born in 1968 in the small Zimbabwean village of Murewa, Dominic Benhura is critically acclaimed as one of the premier stone sculptors in the world.',
   image: {
     url: '/images/recent/apple-of-my-eye-dominic.jpg',
     width: 1500,
@@ -57,6 +62,7 @@ const personSchema = {
   jobTitle: 'Stone sculptor',
   birthDate: '1968',
   birthPlace: { '@type': 'Place', name: 'Murewa, Zimbabwe' },
+  description: BIO.firstSentence,
   nationality: { '@type': 'Country', name: 'Zimbabwe' },
 }
 
@@ -79,59 +85,65 @@ export default function ArtistPage() {
       <div className="min-h-screen" style={{ background: 'linear-gradient(to bottom, #FAF0E2, #E0D5C5)' }}>
       <LightboxProvider>
 
-        {/* Name and bio */}
+        {/* Name, subtitle and the extended bio */}
         <section className="pt-32 md:pt-40 px-6 md:px-10 max-w-7xl mx-auto">
-          <ScrollReveal>
-            <h1
-              className="font-display text-charcoal"
-              style={{ fontSize: 'clamp(2.8rem, 5.5vw, 5.5rem)', fontWeight: 400, lineHeight: 1.05 }}
-            >
-              {NAME}
-            </h1>
-          </ScrollReveal>
-          <div className="divider mt-10" />
-          {/* Phone (under 600px): photo pair above the bio. Wider: bio left, photo pair right (about half), top-aligned. */}
-          <div className="mt-10 flex flex-col gap-8 min-[600px]:grid min-[600px]:grid-cols-2 min-[600px]:items-start min-[600px]:gap-10 md:gap-16">
-            <div
-              className="grid grid-cols-2 gap-3 w-full mx-auto max-w-[calc(2*min(24rem,60svh)*var(--ratio)+0.75rem)] min-[600px]:order-2 min-[600px]:mx-0 min-[600px]:max-w-[calc(2*32rem*var(--ratio)+0.75rem)]"
-              style={{ '--ratio': RATIO_1 } as React.CSSProperties}
-            >
-              {/* Photo 1: whole photo, natural ratio; it sets the height of the pair */}
-              <Image
-                src={PHOTOS[0].src}
-                alt={PHOTOS[0].alt}
-                width={PHOTOS[0].width}
-                height={PHOTOS[0].height}
-                sizes="(max-width: 599px) 50vw, 25vw"
-                priority
-                className="block w-full h-auto"
-              />
-              {/* Photo 2: fills the same height, cropped at the sides with him kept in the middle */}
-              <div className="relative">
-                <Image
-                  src={PHOTOS[1].src}
-                  alt={PHOTOS[1].alt}
-                  fill
-                  sizes="(max-width: 599px) 50vw, 25vw"
-                  priority
-                  className="object-cover"
-                  style={{ objectPosition: '52% 50%' }}
-                />
-              </div>
+          {/* Name, subtitle and link, with the portrait beside them (above them on phones) */}
+          <div className={styles.header}>
+            <div>
+              <ScrollReveal>
+                <h1
+                  className="font-display text-charcoal"
+                  style={{ fontSize: 'clamp(2.8rem, 5.5vw, 5.5rem)', fontWeight: 400, lineHeight: 1.05 }}
+                >
+                  {BIO.name}
+                </h1>
+              </ScrollReveal>
+              <p className={styles.subtitle}>{BIO.subtitle}</p>
+              <a href="#available-works" className={styles.jump}>View available works</a>
             </div>
-            <p
-              className="font-body text-charcoal leading-relaxed min-[600px]:order-1"
-              style={{ fontSize: '0.95rem', maxWidth: '42rem' }}
-            >
-              {artist.bio}
-            </p>
+            <figure className={styles.portrait}>
+              <Image
+                src={PHOTOS[1].src}
+                alt={PHOTOS[1].alt}
+                width={PHOTOS[1].width}
+                height={PHOTOS[1].height}
+                sizes="(max-width: 599px) 9rem, 13rem"
+                priority
+              />
+            </figure>
+          </div>
+          <div className="divider mt-10" />
+
+          <div className={`${styles.bio} mt-10`}>
+            {BIO.sections.map(section => {
+              const set = SECTION_PHOTOS[section.heading]
+              return (
+                <section key={section.heading} className={styles.section}>
+                  {set && (
+                    <figure className={`${styles.photo} ${styles[set.side]} ${set.crop ? styles.cropped : styles.whole}`}>
+                      <Image
+                        src={set.photo.src}
+                        alt={set.photo.alt}
+                        width={set.photo.width}
+                        height={set.photo.height}
+                        sizes="(max-width: 599px) calc(100vw - 3rem), 320px"
+                                                style={{ '--ratio': set.photo.width / set.photo.height } as React.CSSProperties}
+                      />
+                    </figure>
+                  )}
+                  <h2>{section.heading}</h2>
+                  <div className={styles.body} dangerouslySetInnerHTML={{ __html: section.html }} />
+                </section>
+              )
+            })}
           </div>
         </section>
 
         {/* Available works: the homepage cards, grid and lightbox */}
         <section className="pt-20 md:pt-28 pb-16 px-6 md:px-10 max-w-7xl mx-auto">
           <h2
-            className="font-display text-charcoal"
+            id="available-works"
+            className={`${styles.target} font-display text-charcoal`}
             style={{ fontSize: 'clamp(1.8rem, 3vw, 2.6rem)', fontWeight: 400 }}
           >
             Available works
