@@ -95,15 +95,16 @@
   display: block;
 }
 
-/* Name block with the portrait: portrait above the name on phones, to its right from 600px */
+/* Name block with the portrait: portrait above the name on phones, to its right from 600px.
+   The portrait lines up with the right edge of the page content (the end of the divider). */
 .header {
   display: flex;
   flex-direction: column;
-  max-width: 50rem;
 }
 
 .portrait {
   order: -1;
+  align-self: flex-end;
   width: 9rem;
   margin: 0 0 1.5rem;
 }
@@ -147,6 +148,11 @@
     float: left;
     width: 40%;
     margin-right: 2rem;
+  }
+  .right {
+    float: right;
+    width: 40%;
+    margin-left: 2rem;
   }
   .whole img {
     max-width: 100%;

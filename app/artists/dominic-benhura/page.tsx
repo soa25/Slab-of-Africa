@@ -34,7 +34,7 @@ const PHOTOS = [
 // Tablet and desktop: floated beside the section's text. Phones: full width, directly above the section.
 // The portrait (PHOTOS[1]) sits next to his name instead.
 const SECTION_PHOTOS: Record<string, { photo: (typeof PHOTOS)[number]; side: 'left' | 'right'; crop: boolean }> = {
-  'Dominic Studios': { photo: PHOTOS[0], side: 'left', crop: false }, // whole photo, uncropped
+  'Dominic Studios': { photo: PHOTOS[0], side: 'right', crop: false }, // whole photo, uncropped
 }
 
 const works = recentAdditions.filter(a => a.artist === NAME && !a.sold)

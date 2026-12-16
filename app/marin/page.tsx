@@ -290,7 +290,7 @@ export default function MarinPage() {
               letterSpacing: '-0.01em',
             }}
           >
-            Featuring Dominic Benhura
+            Featuring <Link href="/artists/dominic-benhura" className="underline decoration-1 underline-offset-[0.2em] decoration-[rgba(250,240,226,0.4)] transition-colors duration-200 hover:text-[var(--accent-on-dark-hover)] hover:decoration-[var(--accent-on-dark-hover)]">Dominic Benhura</Link>
           </p>
           <p
             className="font-body"
@@ -313,7 +313,8 @@ export default function MarinPage() {
         {/* ── Body text ── */}
         <div style={{ maxWidth: '40rem' }} className="space-y-4">
           <p className="font-body leading-relaxed" style={{ fontSize: '0.9rem', color: C.body }}>
-            This exhibition brings together a selection of works by Dominic Benhura, one of
+            This exhibition brings together a selection of works by{' '}
+            <Link href="/artists/dominic-benhura" className="underline decoration-1 underline-offset-[0.2em] decoration-[rgba(250,240,226,0.4)] transition-colors duration-200 hover:text-[var(--accent-on-dark-hover)] hover:decoration-[var(--accent-on-dark-hover)]">Dominic Benhura</Link>, one of
             Zimbabwe's most celebrated stone sculptors, presented at the Marin Art &amp; Garden
             Center in Ross, California.
           </p>
