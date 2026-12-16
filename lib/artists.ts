@@ -1,12 +1,9 @@
-'use client'
+// Artist names and bios shown on the Artists page. An artist with a slug also has a page at /artists/<slug>.
 
-import { useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
-import ScrollReveal from '@/components/ScrollReveal'
-
-const ARTISTS = [
+export const ARTISTS: { name: string; slug?: string; bio: string }[] = [
   {
     name: 'Dominic Benhura',
+    slug: 'dominic-benhura', // has a page at /artists/dominic-benhura
     bio: `Born in 1968 in the small Zimbabwean village of Murewa, Dominic Benhura is critically acclaimed as one of the premier stone sculptors in the world, with exhibitions spanning over three decades across Africa, America, Asia, and Europe. He came to Harare as a boy and learned the art from other sculptors, including his cousin, eventually finding his own distinct niche. Where his forerunners' work was mostly static, Benhura created forms in motion. From the beginning he showed immense talent, and was working professionally by the age of twelve. His approach is quietly revolutionary. Benhura has an exceptional ability to portray human feeling through form rather than facial expression. Figures mid-leap, children mid-laugh, a body caught between gravity and flight. He has also pushed the boundaries of materials traditionally used in stone sculpture, using one stone inlaid into another to create decorative effects, and incorporating metal, wood, and wire to give his work new and unique qualities. The subjects are expansive. Plants, animals, birds. Though he is most drawn to women and children, a reflection of being raised by his mother and aunt after his father died shortly before he was born. Family runs through almost everything he makes. The reach of his work is hard to overstate. His Leap Frog series is viewed by millions annually as a permanent installation at Hartsfield International Airport in Atlanta, the world's busiest. In 2003, he personally presented Swing Me Mama to Nelson Mandela, which now stands in the permanent collection of the Nelson Mandela Foundation in Johannesburg. The British Museum holds an example of his work in its permanent collection. Dominic Studios, his Harare atelier, is home to a close-knit group of some of the finest sculptors on the continent. A place where the next generation of Zimbabwean stone carvers learns the craft from one of its living masters.`,
   },
   {
@@ -42,111 +39,3 @@ const ARTISTS = [
     bio: `Wilberforce Chewa was born in Guruve, a region that has produced some of Zimbabwe's most significant sculptors, including the late Brighton Sango and Edronzi Rukodzi. He began his artistic life at thirteen, developing his practice alongside his brothers John and Omiro before joining the Sanganai Art Group in 1995 and the Tengenenge Art Community in 1997. He now divides his time between a studio in Hatfield, Harare, and his workshop in Guruve. His work moves across human figures, birds and an increasingly abstract territory — forms that hold their origins lightly.`,
   },
 ]
-
-function ArtistRow({ artist, isLast }: { artist: typeof ARTISTS[0]; isLast: boolean }) {
-  const [open, setOpen] = useState(false)
-
-  return (
-    <>
-      <div>
-        <button
-          className="w-full py-10 md:py-12 text-left focus:outline-none group"
-          onClick={() => setOpen(!open)}
-          aria-expanded={open}
-        >
-          <div className="flex items-center justify-between">
-            <h2
-              className="font-display text-charcoal transition-colors duration-300 group-hover:text-accent-text-on-stone group-hover:underline decoration-1 underline-offset-[0.14em]"
-              style={{
-                fontSize: 'clamp(2rem, 4.5vw, 4rem)',
-                fontWeight: 300,
-                letterSpacing: '-0.01em',
-                lineHeight: 1.1,
-              }}
-            >
-              {artist.name}
-            </h2>
-            <motion.span
-              animate={{ rotate: open ? 45 : 0 }}
-              transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-              className="shrink-0 ml-6"
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                fontSize: '2.2rem',
-                fontWeight: 200,
-                color: 'var(--stone)',
-                opacity: 0.5,
-                lineHeight: 1,
-                userSelect: 'none',
-              }}
-            >
-              +
-            </motion.span>
-          </div>
-        </button>
-
-        <AnimatePresence initial={false}>
-          {open && (
-            <motion.div
-              key="bio"
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: 'auto', opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
-              transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-              style={{ overflow: 'hidden' }}
-            >
-              <div className="pb-10 md:pb-12">
-                <p
-                  className="font-body text-charcoal leading-relaxed"
-                  style={{ fontSize: '0.95rem', maxWidth: '42rem' }}
-                >
-                  {artist.bio}
-                </p>
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </div>
-      {!isLast && <div className="divider" />}
-    </>
-  )
-}
-
-export default function ArtistsPage() {
-  return (
-    <div className="min-h-screen" style={{ background: 'linear-gradient(to bottom, #C4C0BA, #B0ACA6)' }}>
-
-      {/* Header */}
-      <section className="pt-36 md:pt-44 px-6 md:px-16 max-w-7xl mx-auto">
-        <p className="section-label mb-4">The Artists</p>
-        <ScrollReveal>
-          <h1
-            className="font-display text-charcoal"
-            style={{
-              fontSize: 'clamp(2.8rem, 5.5vw, 5.5rem)',
-              fontWeight: 400,
-              lineHeight: 1.05,
-            }}
-          >
-            Sculptors
-          </h1>
-        </ScrollReveal>
-        <div className="divider mt-10" />
-      </section>
-
-      {/* Artist list */}
-      <section className="px-6 md:px-16 max-w-7xl mx-auto pb-32">
-        {ARTISTS.map((artist, i) => (
-          <ArtistRow
-            key={artist.name}
-            artist={artist}
-            isLast={i === ARTISTS.length - 1}
-          />
-        ))}
-      </section>
-
-    </div>
-  )
-}

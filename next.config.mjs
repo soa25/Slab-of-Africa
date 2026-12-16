@@ -8,6 +8,7 @@ const nextConfig = {
       { source: '/new-page', destination: '/', permanent: true },
       { source: '/work', destination: '/', permanent: true },
       { source: '/fairs', destination: '/exhibits', permanent: true },
+      { source: '/dominicbenhura', destination: '/artists/dominic-benhura', permanent: true },
     ]
   },
   images: {

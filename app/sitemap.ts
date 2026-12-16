@@ -28,6 +28,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: 'https://www.slabofafrica.com/artists/dominic-benhura',
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://www.slabofafrica.com/exhibits',
       lastModified: new Date(),
       changeFrequency: 'monthly',
