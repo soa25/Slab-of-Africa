@@ -55,13 +55,13 @@ export const recentAdditions: Artwork[] = [
     material: 'Springstone and Dolomite',
     size: '36 × 15 × 8 in',
     year: 2024,
-    image: '/images/recent/apple-of-my-eye-dominic-garden-2.jpg',
+    image: '/images/recent/apple-of-my-eye-dominic/apple-of-my-eye-dominic-garden-2.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
     images: [
-      '/images/recent/apple-of-my-eye-dominic-garden-2.jpg',
+      '/images/recent/apple-of-my-eye-dominic/apple-of-my-eye-dominic-garden-2.jpg',
       '/images/recent/apple-of-my-eye-dominic.jpg',
-      '/images/recent/apple-of-my-eye-dominic-garden.jpg',
+      '/images/recent/apple-of-my-eye-dominic/apple-of-my-eye-dominic-garden.jpg',
     ],
     photoLabels: ['shown in a garden, second view', '', 'shown in a garden'],
     photoFits: ['cover', '', 'cover'],
@@ -124,7 +124,7 @@ export const recentAdditions: Artwork[] = [
     description: 'Placeholder description for this work.',
     images: [
       '/images/recent/happiness-dominic.jpg',
-      '/images/recent/happiness-dominic-garden.jpg',
+      '/images/recent/happiness-dominic/happiness-dominic-garden.jpg',
     ],
     photoLabels: ['', 'shown in a garden'],
     photoFits: ['', 'cover'],
@@ -259,8 +259,8 @@ export const recentAdditions: Artwork[] = [
     description: 'Placeholder description for this work.',
     images: [
       '/images/recent/dancing-away-dominic.jpg',
-      '/images/recent/dancing-away-dominic-garden.jpg',
-      '/images/recent/dancing-away-dominic-garden-2.jpg',
+      '/images/recent/dancing-away-dominic/dancing-away-dominic-garden.jpg',
+      '/images/recent/dancing-away-dominic/dancing-away-dominic-garden-2.jpg',
     ],
     photoLabels: ['', 'shown in a garden', 'shown in a garden, second view'],
     photoFits: ['', 'cover', 'cover'],
@@ -434,7 +434,7 @@ export const recentAdditions: Artwork[] = [
     description: 'Placeholder description for this work.',
     images: [
       '/images/recent/Joyous-moment-dominic.jpg',
-      '/images/recent/joyous-moment-dominic-garden.jpg',
+      '/images/recent/joyous-moment-dominic/joyous-moment-dominic-garden.jpg',
     ],
     photoLabels: ['', 'shown in a garden'],
     photoFits: ['', 'cover'],
@@ -533,8 +533,8 @@ export const recentAdditions: Artwork[] = [
     description: 'Placeholder description for this work.',
     images: [
       '/images/recent/relaxing-with-mum-dominic.jpg',
-      '/images/recent/relaxing-with-mum-dominic-garden.jpg',
-      '/images/recent/relaxing-with-mum-dominic-garden-2.jpg',
+      '/images/recent/relaxing-with-mum-dominic/relaxing-with-mum-dominic-garden.jpg',
+      '/images/recent/relaxing-with-mum-dominic/relaxing-with-mum-dominic-garden-2.jpg',
     ],
     photoLabels: ['', 'shown beside a pond in a garden', 'shown beside a pond in a garden, second view'],
     photoFits: ['', 'cover', 'cover'],
@@ -565,7 +565,7 @@ export const recentAdditions: Artwork[] = [
     description: 'Placeholder description for this work.',
     images: [
       '/images/recent/I-like-it-mum-dominic.jpg',
-      '/images/recent/i-like-it-mum-dominic-garden.jpg',
+      '/images/recent/i-like-it-mum-dominic/i-like-it-mum-dominic-garden.jpg',
     ],
     photoLabels: ['', 'shown in a garden'],
     photoFits: ['', 'cover'],
@@ -692,7 +692,7 @@ export const recentAdditions: Artwork[] = [
     description: 'Placeholder description for this work.',
     images: [
       '/images/recent/pat-cake-dominic.jpg',
-      '/images/recent/pat-cake-dominic-garden.jpg',
+      '/images/recent/pat-cake-dominic/pat-cake-dominic-garden.jpg',
     ],
     photoLabels: ['', 'shown in a garden'],
     photoFits: ['', 'cover'],
@@ -723,7 +723,7 @@ export const recentAdditions: Artwork[] = [
     description: 'Placeholder description for this work.',
     images: [
       '/images/recent/feeling-great-dominic.jpg',
-      '/images/recent/feeling-great-dominic-garden.jpg',
+      '/images/recent/feeling-great-dominic/feeling-great-dominic-garden.jpg',
     ],
     photoLabels: ['', 'shown in a garden'],
     photoFits: ['', 'cover'],
