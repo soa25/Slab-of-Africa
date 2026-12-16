@@ -55,16 +55,16 @@ export const recentAdditions: Artwork[] = [
     material: 'Springstone and Dolomite',
     size: '36 × 15 × 8 in',
     year: 2024,
-    image: '/images/recent/apple-of-my-eye-dominic.jpg',
+    image: '/images/recent/apple-of-my-eye-dominic-garden-2.jpg',
     aspectRatio: 'portrait',
     description: 'Placeholder description for this work.',
     images: [
+      '/images/recent/apple-of-my-eye-dominic-garden-2.jpg',
       '/images/recent/apple-of-my-eye-dominic.jpg',
       '/images/recent/apple-of-my-eye-dominic-garden.jpg',
-      '/images/recent/apple-of-my-eye-dominic-garden-2.jpg',
     ],
-    photoLabels: ['', 'shown in a garden', 'shown in a garden, second view'],
-    photoFits: ['', 'cover', 'cover'],
+    photoLabels: ['shown in a garden, second view', '', 'shown in a garden'],
+    photoFits: ['cover', '', 'cover'],
   },
   // 2
   {
