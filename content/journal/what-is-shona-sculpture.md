@@ -185,7 +185,7 @@ Shona sculpture also travels. Over the decades touring shows have filled botanic
 
 | Place | City | What's there |
 | --- | --- | --- |
-| West Portal Gallery | San Francisco, CA | Pieces from the Slab of Africa collection currently on show |
+| [West Portal Gallery](https://www.westportalgallery.com/) | San Francisco, CA | Pieces from the Slab of Africa collection currently on show |
 | ART-FAIR-Mont, during SF Art Week | San Francisco, CA | Slab of Africa exhibiting |
 | Private viewings | Bay Area, CA | By appointment: <shaan@slabofafrica.com> |
 
