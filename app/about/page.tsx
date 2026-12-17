@@ -30,7 +30,8 @@ export default function AboutPage() {
       <div className="px-6 md:px-10 max-w-7xl mx-auto">
 
         {/* ── Section 1: About Slab of Africa — text left · image right ────── */}
-        <section className="py-20 md:py-28">
+        {/* No top padding on phones, so the heading starts at the same height as the other pages */}
+        <section className="pt-0 pb-20 md:py-28">
           <div className="grid md:grid-cols-2 gap-x-12 md:gap-x-20 gap-y-12 items-start">
 
             <ScrollReveal delay={0.05}>
