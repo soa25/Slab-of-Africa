@@ -8,7 +8,7 @@ Shona sculpture is a modern art movement of hand carved stone sculpture from Zim
 
 The first piece that stopped me was in a friend's garden. It was a large springstone abstract, all curves, and the afternoon sun was coming through its open spaces so the light seemed to be part of the sculpture. I never learned who carved it. I just remember the scale of it, and standing there in awe.
 
-I see the same reaction in people now. They are surprised at how smooth the surface is, and sometimes that it is stone at all. Then they learn that almost every piece is carved from a single block, with nothing glued or joined, however intricate the detail. And most have never seen stones in these colours, because many of them are found only in Zimbabwe and the surrounding region.
+I see the same reaction in people now. They are surprised at how smooth the surface is, and sometimes that it is stone at all. Then they learn that the main body of almost every piece is carved from a single block of stone, however intricate the detail. And most have never seen stones in these colours, because many of them are found only in Zimbabwe and the surrounding region.
 
 This guide covers where the movement came from, the stones and how the work is made, the artists who defined it, and why it matters to collectors and designers today.
 
@@ -72,6 +72,8 @@ Zimbabwe sits on the Great Dyke, a band of mineral rich rock running through the
 
 Each sculpture is carved from a single block, by hand. The artist roughs out the form with hammer and chisel, refines it with files and rasps, then sands it with progressively finer paper. Heat and wax bring the colour up to its final depth. Many sculptors leave part of the surface raw and polish the rest, so the finished piece shows both the stone as it came out of the ground and what the artist made of it.
 
+That single block is the heart of the tradition, and it still holds. Some sculptors taking a more contemporary path now go a step further: they inlay pieces of other stones into the surface, or attach them with a specialist adhesive, to add colour or texture a single stone cannot give. The main body is still carved from one block. These additions are a newer technique chosen for effect, and they sit alongside the traditional approach rather than replacing it.
+
 Many carvers describe the process as a collaboration with the stone. The belief that nothing in nature is truly lifeless runs through the work: the sculptor studies the block, and its shape, grain and colour suggest the form within.
 
 Which stone an artist carves comes down first to what is available. Many sculptors find and source their own stone, and often start work at the site where it is found, carving away the excess so a block is light enough to move.
@@ -85,7 +87,7 @@ The stone also needs time between sessions. As the artists describe it, a block 
 The history tells you where the work comes from. Your eyes and hands tell you whether a piece is the real thing.
 
 - **Weight.** Springstone and serpentine are dense. A genuine piece feels heavier than it looks. Density varies from stone to stone, so there is no simple rule, but weight is a good first check.
-- **One block.** The sculpture itself is carved from a single stone, with no joins or glue lines. Bases vary: some artists, Dominic Benhura among them, carve the base from the same block, some simply flatten the bottom so the piece stands, and some attach a base afterwards so it can be removed or changed.
+- **One block.** The main body of the sculpture is carved from a single stone, with no joins or glue lines through it. Some contemporary pieces add inlays or accents in other stones, but these are deliberate details on a solid body, not repairs or a figure assembled from parts. Bases vary: some artists, Dominic Benhura among them, carve the base from the same block, some simply flatten the bottom so the piece stands, and some attach a base afterwards so it can be removed or changed.
 - **The surface.** Look for the contrast between polished and raw stone, and tool marks in the textured areas. Resin or cast copies are uniform and often slightly warm or plastic to the touch. Check for cracks or repairs, and learn to tell them apart from natural veins, which are part of the stone's character.
 - **The signature.** Most sculptors carve their name or initials into the stone, usually low on the piece or underneath where it is out of sight. A few choose not to sign.
 - **One of a kind.** Ten identical pieces on a shelf is a sign of production work, not an artist's sculpture.
@@ -116,7 +118,7 @@ Dominic grew up, like many Zimbabweans, in a family where money was tight. His f
 
 &#91;image: Apple of My Eye by Dominic Benhura, a springstone and dolomite sculpture of a mother lifting her child high above her head\]
 
-*Apple of My Eye* by Dominic Benhura, springstone and dolomite.
+*Apple of My Eye* by Dominic Benhura, springstone and dolomite. The springstone body is carved from one block, with dolomite added to the surface for colour and texture.
 
 ## Our view: beyond the familiar story
 
@@ -203,7 +205,7 @@ Gardens are one of the best settings for this work, where stone meets daylight a
 
 **Can I choose a base for my sculpture?** Yes. Clients can ask for a base in a particular stone or colour, and we will do our best to match it. If a piece is going on a white surface, for example, we can have a white granite base fitted.
 
-**How can I tell if a piece is authentic?** Check that there are no cracks, joins or repairs in the stone, remembering that natural veins are not flaws. Then look for the artist's signature, usually carved low on the piece or underneath.
+**How can I tell if a piece is authentic?** Check that the main body of the stone has no cracks, joins or repairs, remembering that natural veins are not flaws, and that inlaid or attached accents in another stone are a deliberate contemporary technique. Then look for the artist's signature, usually carved low on the piece or underneath.
 
 **Who are the most famous Shona sculptors?** First generation masters include Nicholas Mukomberanwa, Henry Munyaradzi, John Takawira and Joram Mariga. Among later sculptors, Dominic Benhura is the most widely recognised internationally.
 

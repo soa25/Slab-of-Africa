@@ -28,6 +28,8 @@ export interface JournalPostMeta {
   description: string
   /** YYYY-MM-DD */
   datePublished: string
+  /** YYYY-MM-DD, when the article was last edited (Article structured data); defaults to datePublished */
+  dateModified?: string
   author: { name: string; jobTitle: string }
   /** One of `photos`: the cover on the index and the share image */
   cover: string
@@ -41,6 +43,7 @@ export const POSTS: JournalPostMeta[] = [
     description:
       "Shona sculpture is Zimbabwe's modern stone carving movement, born in the 1950s and shown at MoMA and the Musée Rodin. Its history, stones and artists.",
     datePublished: '2026-12-04',
+    dateModified: '2026-12-22',
     author: { name: 'Shaan', jobTitle: 'Founder of Slab of Africa' },
     cover: 'Pretty Woman',
     photos: [

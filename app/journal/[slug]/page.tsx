@@ -79,7 +79,7 @@ export default async function JournalPostPage({ params }: Props) {
     description: post.description,
     image: [coverUrl],
     datePublished: post.datePublished,
-    dateModified: post.datePublished,
+    dateModified: post.dateModified ?? post.datePublished,
     author: {
       '@type': 'Person',
       name: post.author.name,
