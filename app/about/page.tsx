@@ -29,10 +29,10 @@ export default function AboutPage() {
 
       <div className="px-6 md:px-10 max-w-7xl mx-auto">
 
-        {/* ── Section 1: About Slab of Africa — text left · image right ────── */}
-        {/* No top padding on phones, so the heading starts at the same height as the other pages */}
-        <section className="pt-0 pb-20 md:py-28">
-          <div className="grid md:grid-cols-2 gap-x-12 md:gap-x-20 gap-y-12 items-start">
+        {/* ── Section 1: About Slab of Africa — text across the full width ── */}
+        {/* No top padding, so the heading starts at the same height as on the other pages */}
+        <section className="pt-0 pb-20 md:pb-28">
+          <div>
 
             <ScrollReveal delay={0.05}>
               <p className="section-label mb-6">About</p>
@@ -49,7 +49,7 @@ export default function AboutPage() {
                 About Slab<br />
                 <em style={{ fontStyle: 'italic', fontWeight: 300 }}>of Africa</em>
               </h1>
-              <div className="space-y-5">
+              <div className="space-y-2">
                 <p className="font-body text-muted leading-relaxed" style={{ fontSize: '0.975rem' }}>
                   Slab of Africa exists for one reason: the world should know these artists.
                 </p>
@@ -66,14 +66,6 @@ export default function AboutPage() {
                   Every piece is a direct connection between the person who made it and the person who now holds it. That connection is, in many ways, the whole point.
                 </p>
               </div>
-            </ScrollReveal>
-
-            <ScrollReveal delay={0.13}>
-              <AboutImage
-                src="/images/about/DSC_1014.JPG"
-                alt="Hand-carved Shona stone sculpture from Zimbabwe — serpentine and springstone African art carved from a single block"
-                priority
-              />
             </ScrollReveal>
 
           </div>
